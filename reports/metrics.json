@@ -1,0 +1,60 @@
+{
+  "data": {
+    "policies": 677991,
+    "policy_years": 358343.5,
+    "claims": 26405,
+    "policies_with_a_claim": 0.0368,
+    "claims_per_policy_year": 0.0737,
+    "average_claim_amount": 1867.2,
+    "claim_cost_per_policy_year": 137.6
+  },
+  "rows": {
+    "train": 542392,
+    "test": 135599
+  },
+  "frequency_test": {
+    "flat_rate": {
+      "poisson_deviance": 0.4705,
+      "gini": 0.0,
+      "predicted_claims": 5299.7,
+      "actual_claims": 5234
+    },
+    "poisson_glm": {
+      "poisson_deviance": 0.4493,
+      "gini": 0.2852,
+      "predicted_claims": 5305.1,
+      "actual_claims": 5234
+    },
+    "gradient_boosting": {
+      "poisson_deviance": 0.4427,
+      "gini": 0.3153,
+      "predicted_claims": 5317.2,
+      "actual_claims": 5234
+    }
+  },
+  "frequency_base_rate": 0.0437,
+  "severity_test": {
+    "claims_in_test": 5234,
+    "actual_average_claim": 1855.7,
+    "flat_average_claim": 1870.0,
+    "glm_mean_predicted_claim": 1866.0,
+    "mean_abs_error_flat": 1566.4,
+    "mean_abs_error_glm": 1561.2,
+    "glm_prediction_range": [
+      1493.0,
+      2344.0
+    ],
+    "share_of_claims_capped": 0.00155
+  },
+  "pure_premium_test": {
+    "flat_premium_per_policy_year": 138.1,
+    "predicted_total_cost": 9861594.0,
+    "actual_total_cost": 9712757.0,
+    "gini": 0.3401,
+    "premium_5th_percentile": 61.8,
+    "premium_median": 112.8,
+    "premium_95th_percentile": 328.4,
+    "safest_decile_cost_vs_flat": 0.403,
+    "riskiest_decile_cost_vs_flat": 2.732
+  }
+}
