@@ -253,17 +253,14 @@ auto-insurance-pricing-model/
 │   └── plots.py               All figures
 ├── tests/test_project.py      Checks on the building blocks
 ├── data/README.md             Source, column guide, cleaning decisions
-├── reports/
-│   ├── metrics.json           Every number quoted in this README
-│   ├── frequency_relativities.csv
-│   ├── severity_relativities.csv
-│   ├── frequency_deciles_glm.csv
-│   ├── pure_premium_deciles.csv
-│   ├── MODEL_CARD.md
-│   └── figures/
-└── docs/
-    ├── INTERVIEW_GUIDE.md     Questions an interviewer might ask, with answers
-    └── STUDY_PLAN.md          A path through the code, with exercises
+└── reports/
+    ├── metrics.json           Every number quoted in this README
+    ├── frequency_relativities.csv
+    ├── severity_relativities.csv
+    ├── frequency_deciles_glm.csv
+    ├── pure_premium_deciles.csv
+    ├── MODEL_CARD.md
+    └── figures/
 ```
 
 ## What I would do next
